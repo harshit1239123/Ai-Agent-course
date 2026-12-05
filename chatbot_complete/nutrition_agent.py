@@ -4,7 +4,7 @@ import chromadb
 from agents import (
     Agent,
     function_tool,
-)
+) 
 
 chroma_path = Path(__file__).parent.parent / "chroma"
 chroma_client = chromadb.PersistentClient(path=str(chroma_path))

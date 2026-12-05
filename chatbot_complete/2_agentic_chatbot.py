@@ -14,7 +14,7 @@ async def on_message(message: cl.Message):
     result = Runner.run_streamed(
         nutrition_agent,
         message.content,
-    )
+    ) 
 
     msg = cl.Message(content="")
     async for event in result.stream_events():
